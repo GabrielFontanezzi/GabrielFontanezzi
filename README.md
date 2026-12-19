@@ -14,11 +14,5 @@ GeneXus · GitHub Actions · Jenkins · Docker · Linux · AWS S3
   integrações com Mercado Pago e emissão fiscal, CI/CD com GitHub Actions e deploy em VPS Linux.
   O código é privado porque atende clientes, mas posso apresentar a arquitetura em entrevista.
 
-## Projetos públicos
-| Projeto | O que mostra |
-|---|---|
-| [DesafioTecnico](https://github.com/GabrielFontanezzi/DesafioTecnico) | API REST com Spring Security, JWT, BCrypt e Swagger |
-| banco-digital *(em construção)* | Spring Boot, PostgreSQL, Flyway, Docker, testes e CI |
-
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/gabriel-fontanezzi)
